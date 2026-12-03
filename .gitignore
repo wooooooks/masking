@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.tmp
+icon_preview.png
+*.zip
+# 개인정보가 들어 있을 수 있는 문서는 올리지 않는다
+*.hwp
+*.hwpx
+# 로컬 메모 (저장소에 올리지 않음)
+요구사항.txt
